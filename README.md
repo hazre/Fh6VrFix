@@ -4,16 +4,26 @@ Creates a Steam uninstall registry entry so the [NALULUNA FH6 VR mod](https://ko
 
 ## Usage
 
-> [!WARNING]
-> The VR mod does not support the Xbox Game Pass / Microsoft Store version of Forza Horizon 6.
+### Fh6VrFix.exe (recommended)
 
-1. Select `forzahorizon6.exe` in the file picker (or type/paste the path)
-2. Click **Install** (or **Force Install** if already registered)
-3. Run the VR mod launcher and launch the game normally
+1. Download [Fh6VrFix.exe](https://github.com/hazre/Fh6VrFix/releases/latest/download/Fh6VrFix.exe)
+2. Select `forzahorizon6.exe` in the file picker (or type/paste the path)
+3. Click **Install** (or **Force Install** if already registered)
+4. Run the VR mod launcher and launch the game normally
+
+### Fh6VrFix.reg (if you'd rather not run an exe)
+
+1. Download [`Fh6VrFix.reg`](https://raw.githubusercontent.com/hazre/Fh6VrFix/main/scripts/Fh6VrFix.reg)
+2. Open it in a text editor
+3. Replace `C:\\Program Files\\Forza Horizon 6` with the actual path to your Forza Horizon 6 install
+4. Save the file and double-click it, then confirm the prompt
+
+To remove the registry entry later, double-click [`Fh6VrFix_Uninstall.reg`](https://raw.githubusercontent.com/hazre/Fh6VrFix/main/scripts/Fh6VrFix_Uninstall.reg).
 
 > [!NOTE]
-> Requires administrator privileges to write to `HKLM`. Right-click → Run as administrator if you get an access denied error.
+> Requires administrator privileges. Right-click → Run as administrator if you get an access denied error.
 
+Tested against NALULUNA FH6 VR mod v0.3.1
 
 ## Prerequisites
 
